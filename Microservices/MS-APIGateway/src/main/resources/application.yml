@@ -1,0 +1,14 @@
+server:
+  port: 8999
+#
+#spring:
+#  application:
+#    name: APIGateway
+#  cloud:
+#    gateway:
+#          routes:
+#            - id: loanService
+#              uri: http://localhost:9090
+#              predicates:
+#                - Path=/loan/api/v1.0/**
+#

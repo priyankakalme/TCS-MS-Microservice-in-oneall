@@ -1,0 +1,33 @@
+    first commit
+
+commit 63c4629b58a8ec833a5ecd26847eb6c4e10260ce
+Author: priyankakalme <priyankanamdevkalme1965@gmail.com>
+Date:   Tue Dec 9 10:48:53 2025 +0000
+
+labuser@ip-172-31-35-49:~/git$ git branch -D feature
+Deleted branch feature (was 9a198be).
+labuser@ip-172-31-35-49:~/git$ git log
+commit 0a4ae8c17139ee68030802ece2f0dc8d273478b0 (HEAD -> master)
+Merge: 61de350 9a198be
+Author: priyankakalme <priyankanamdevkalme1965@gmail.com>
+Date:   Tue Dec 9 11:07:29 2025 +0000
+
+    merge conflict resolved retained both cons meth
+
+commit 9a198befe09e216a43d23c837128edec2ad15e8e
+Author: priyankakalme <priyankanamdevkalme1965@gmail.com>
+Date:   Tue Dec 9 11:02:27 2025 +0000
+
+    first commitin feature
+
+commit 61de3502563515cd61ca22326923cff1c788d35a
+Author: priyankakalme <priyankanamdevkalme1965@gmail.com>
+Date:   Tue Dec 9 11:01:35 2025 +0000
+
+    first commit
+
+commit 63c4629b58a8ec833a5ecd26847eb6c4e10260ce
+Author: priyankakalme <priyankanamdevkalme1965@gmail.com>
+Date:   Tue Dec 9 10:48:53 2025 +0000
+
+labuser@ip-172-31-35-49:~/git$
